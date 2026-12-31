@@ -4,3 +4,4 @@ Java and Spring Boot services exploring persistence, messaging, resilience, and 
 ## Projects
 
 - [idempotent-order-api](idempotent-order-api/) - Spring Boot order API where an Idempotency-Key header makes retried POST requests safe from duplicates.
+- [transactional-outbox](transactional-outbox/) - Spring Boot transactional outbox that saves bookings and events atomically, with at-least-once publishing and consumer deduplication (local fake broker).
